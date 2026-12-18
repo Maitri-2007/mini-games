@@ -4,7 +4,7 @@ A web-based interactive mini-games collection built using **Flask**, styled with
 
 ** Live Demo:** [https://minigames-py.vercel.app/](https://minigames-py.vercel.app/)
 
-## 🕹️ Included Games
+##  Included Games
 1. **Guess the Number** (1 - 100)
 2. **Roll Two Dice** 🎲
 3. **Coin Flip** 🪙 (with live stats tracking)
